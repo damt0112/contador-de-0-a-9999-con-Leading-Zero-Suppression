@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Aug 26 15:27:21 2025
+# Process ID: 2360
+# Current directory: D:/PROYECTOS VIVADO 2025-2/contador_0_9999 LZS/contador_0_9999.runs/synth_1
+# Command line: vivado.exe -log SupContador.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source SupContador.tcl
+# Log file: D:/PROYECTOS VIVADO 2025-2/contador_0_9999 LZS/contador_0_9999.runs/synth_1/SupContador.vds
+# Journal file: D:/PROYECTOS VIVADO 2025-2/contador_0_9999 LZS/contador_0_9999.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source SupContador.tcl -notrace
